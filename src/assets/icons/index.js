@@ -35,6 +35,26 @@ import azure from './azure.svg'
 import webrtc from './webrtc.svg'
 import tutorconnect from './tutorconnect.png'
 import ecommerce from './ecommerce.png'
+import fastapi from './fastapi.svg'
+import celery from './celery.svg'
+import postgresql from './postgresql.svg'
+import mysql from './mysql.svg'
+import nginx from './nginx.svg'
+import gunicorn from './gunicorn.svg'
+import expo from './expo.svg'
+import vercel from './vercel.svg'
+import render from './render.svg'
+import githubactions from './githubactions.svg'
+import elasticsearch from './elasticsearch.svg'
+import drf from './drf.svg'
+import ninja from './ninja.svg'
+import websocket from './websocket.svg'
+import webhook from './webhook.svg'
+import hl7 from './hl7.svg'
+import dicom from './dicom.svg'
+import pacs from './pacs.svg'
+import lis from './lis.svg'
+import device from './device.svg'
 export {
     css,
     express,
@@ -72,5 +92,25 @@ export {
     azure, 
     webrtc,
     tutorconnect,
-    ecommerce
+    ecommerce,
+    fastapi,
+    celery,
+    postgresql,
+    mysql,
+    nginx,
+    gunicorn,
+    expo,
+    vercel,
+    render,
+    githubactions,
+    elasticsearch,
+    drf,
+    ninja,
+    websocket,
+    webhook,
+    hl7,
+    dicom,
+    pacs,
+    lis,
+    device,
 }
