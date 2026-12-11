@@ -13,11 +13,7 @@ const Projects = () => {
       </h1>
       <div className="mt-5 flex flex-col gap-3 text-slate-500">
         <p>
-          I've built many projects in a short time span, to learn about the tech
-          and how to implement them. But these are the ones I think are worth
-          mentioning. They are open source, feel free to explore the codebase
-          and contribute your ideas for further enhancements. Your contribution
-          is highly valued!
+          Selected projects that reflect my experience building full stack applications, real-time communication, and e-commerce workflows.
         </p>
       </div>
 

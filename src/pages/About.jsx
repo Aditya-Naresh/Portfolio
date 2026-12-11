@@ -1,99 +1,95 @@
-import React from "react";
-import { skills, experiences } from "../constants";
 import {
   VerticalTimeline,
   VerticalTimelineElement,
 } from "react-vertical-timeline-component";
 import "react-vertical-timeline-component/style.min.css";
 import CTA from "../components/CTA";
+import { experiences, openSourceContribution, skills } from "../constants";
 
 const About = () => {
   return (
     <section className="max-container">
       <h1 className="head-text">
-        Hello I'm{" "}
-        <span className="blue-gradient_text font-semibold">Aditya Naresh</span>
+        Systems-focused <span className="blue-gradient_text font-semibold">Full Stack Engineer</span>
       </h1>
-      <div className="mt-5 flex flex-col gap-3 text-slate-500">
+      <div className="mt-5 flex flex-col gap-3 text-slate-600">
         <p>
-          Fullstack Developer based in India, specializing in building applications and
-          solving problems.
+          I build full stack software for high-availability MedTech environments. My work spans Python backends, React interfaces, desktop applications, and real-time systems that communicate with laboratory hardware. I contribute to a global platform serving users across 35+ countries.
         </p>
       </div>
-      <div className="py-10 flex flex-col">
-        <h3 className="subhead-text">My Skills</h3>
 
-        <div className="mt-16 flex flex-wrap gap-12">
+      <div className="py-10">
+        <h2 className="subhead-text">Technical Skills</h2>
+        <div className="mt-8 flex flex-wrap gap-3">
           {skills.map((skill) => (
-            <div className="block-container w-20 h-20">
-              <div className="btn-back rounded-xl" />
-              <div className="btn-font rounded-xl flex justify-center items-center">
-                <img
-                  src={skill.imageUrl}
-                  alt={skill.name}
-                  className="w-1/2 h-1/2 object-contain"
-                />
-              </div>
+            <div
+              key={skill.name}
+              className="flex items-center gap-2 rounded-xl border border-slate-200 bg-white px-3 py-2 shadow-sm"
+              title={skill.type}
+            >
+              <img src={skill.imageUrl} alt="" className="h-5 w-5 object-contain" />
+              <span className="text-sm font-medium text-slate-700">{skill.name}</span>
             </div>
+          ))}
+          {[
+            "FastAPI", "Django REST Framework", "Django Channels", "Electron",
+            "WebSockets", "PostgreSQL", "MySQL", "Nginx", "Gunicorn", "CI/CD",
+            "Python 2-to-3 modernization", "Hardware interfacing", "API caching",
+          ].map((skill) => (
+            <span key={skill} className="rounded-xl border border-slate-200 bg-white px-3 py-2 text-sm font-medium text-slate-700 shadow-sm">
+              {skill}
+            </span>
           ))}
         </div>
       </div>
-      {/* <div className="py-16">
-        <h3 className="mt-5 flex flex-col gap-3">Work Experience</h3>
-        <p>
-          I've tried out different jobs in different industries, adapting
-          quickly and thriving in different environments. Here's the rundown:
-        </p>
-      </div>
-      <div className="mt-12 flex">
-        <VerticalTimeline>
-          {experiences.map((experience, index) => (
-            <VerticalTimelineElement
-              key={experience.company_name}
-              date={experience.date}
-              icon={
-                <div className="flext justify-center items-center w-full h-full">
-                  <img
-                    src={experience.icon}
-                    alt={experience.company_name}
-                    className="w-[60%] h-[60%] object-contain"
-                  />
-                </div>
-              }
-              iconStyle={{background: experience.iconBg}}
-              contentStyle={{
-                borderBottom: "8px",
-                borderStyle: "solid",
-                borderBottomColor: experience.iconBg,
-                boxShadow: "none",
-              }}
-            >
-              <div>
-                <h3 className="text-black text-xl font-poppins font-semibold">
+
+      <div className="py-10">
+        <h2 className="subhead-text">Professional Experience</h2>
+        <div className="mt-10">
+          <VerticalTimeline>
+            {experiences.map((experience) => (
+              <VerticalTimelineElement
+                key={experience.company_name}
+                date={experience.date}
+                icon={
+                  <div className="flex h-full w-full items-center justify-center">
+                    <img src={experience.icon} alt="" className="h-[60%] w-[60%] object-contain" />
+                  </div>
+                }
+                iconStyle={{ background: experience.iconBg }}
+                contentStyle={{
+                  borderBottom: "8px solid #dbeafe",
+                  boxShadow: "none",
+                }}
+              >
+                <h3 className="font-poppins text-xl font-semibold text-black">
                   {experience.title}
                 </h3>
-                <p
-                  className="text-black-500 font-medium font-base"
-                  style={{ margin: 0 }}
-                >
-                  {experience.company_name}
-                </p>
-              </div>
-              <ul className="my-5 list-disc ml-5 space-y-2">
-                {experience.points.map((point, index) => (
-                  <li
-                    key={`experience-point-${index}`}
-                    className="text-black-500/50 font-normal pl-1 text-sm"
-                  >
-                    {point}
-                  </li>
-                ))}
-              </ul>
-            </VerticalTimelineElement>
-          ))}
-        </VerticalTimeline>
-      </div> */}
-      <hr className="border-slate-200"/>
+                <p className="!m-0 font-medium text-slate-600">{experience.company_name}</p>
+                <ul className="my-5 ml-5 list-disc space-y-2">
+                  {experience.points.map((point) => (
+                    <li key={point} className="pl-1 text-sm leading-relaxed text-slate-600">
+                      {point}
+                    </li>
+                  ))}
+                </ul>
+              </VerticalTimelineElement>
+            ))}
+          </VerticalTimeline>
+        </div>
+      </div>
+
+      <div className="py-8">
+        <h2 className="subhead-text">Open Source</h2>
+        <div className="mt-5 rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
+          <h3 className="text-xl font-semibold text-slate-900">{openSourceContribution.name}</h3>
+          <ul className="mt-4 ml-5 list-disc space-y-2 text-sm leading-relaxed text-slate-600">
+            {openSourceContribution.points.map((point) => <li key={point}>{point}</li>)}
+          </ul>
+        </div>
+      </div>
+
+      <hr className="border-slate-200" />
       <CTA />
     </section>
   );
