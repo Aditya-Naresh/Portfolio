@@ -5,7 +5,6 @@ import {
 import "react-vertical-timeline-component/style.min.css";
 import CTA from "../components/CTA";
 import {
-  earlierExperience,
   education,
   experiences,
   highlights,
@@ -83,6 +82,7 @@ const About = () => {
                   {experience.title}
                 </h3>
                 <p className="!m-0 font-medium text-slate-600">{experience.company_name}</p>
+                {experience.points.length > 0 && (
                 <ul className="my-5 ml-5 list-disc space-y-2">
                   {experience.points.map((point) => (
                     <li key={point} className="pl-1 text-sm leading-relaxed text-slate-600">
@@ -90,29 +90,11 @@ const About = () => {
                     </li>
                   ))}
                 </ul>
+                )}
               </VerticalTimelineElement>
             ))}
           </VerticalTimeline>
         </div>
-      </div>
-
-      <div className="py-10">
-        <h2 className="subhead-text">Earlier Experience</h2>
-        <p className="mt-3 text-sm text-slate-500">
-          Before software I worked in operations, logistics and hospitality, including a stint in Qatar. It taught me accuracy, customer handling and working under pressure.
-        </p>
-        <ol className="mt-6 space-y-4 border-l-2 border-blue-100 pl-6">
-          {earlierExperience.map((item) => (
-            <li key={item.title} className="relative">
-              <span className="absolute -left-[31px] top-1.5 h-3 w-3 rounded-full border-2 border-blue-500 bg-white" />
-              <p className="text-xs font-medium uppercase tracking-wide text-slate-400">{item.date}</p>
-              <h3 className="font-poppins text-base font-semibold text-slate-900">{item.title}</h3>
-              {item.detail && (
-                <p className="mt-1 text-sm leading-relaxed text-slate-600">{item.detail}</p>
-              )}
-            </li>
-          ))}
-        </ol>
       </div>
 
       <div className="py-6">
