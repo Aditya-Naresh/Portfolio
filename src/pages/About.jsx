@@ -18,7 +18,7 @@ const About = () => {
       <div className="fade-up">
         <span className="open-pill">
           <span className="h-2 w-2 rounded-full bg-emerald-500" />
-          Open to roles in India and the Gulf · Immediate joiner · Willing to relocate
+          Open to roles worldwide · Willing to relocate · Immediate joiner
         </span>
         <h1 className="head-text mt-5">
           Software Developer building{" "}
