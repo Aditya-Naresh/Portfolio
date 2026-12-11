@@ -55,6 +55,9 @@ import dicom from './dicom.svg'
 import pacs from './pacs.svg'
 import lis from './lis.svg'
 import device from './device.svg'
+import electron from './electron.svg'
+import cache from './cache.svg'
+import upgrade from './upgrade.svg'
 export {
     css,
     express,
@@ -113,4 +116,7 @@ export {
     pacs,
     lis,
     device,
+    electron,
+    cache,
+    upgrade,
 }
