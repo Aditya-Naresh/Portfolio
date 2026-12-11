@@ -24,7 +24,7 @@ const renderContent = {
       </h1>
       <span className="open-pill">
         <span className="h-2 w-2 rounded-full bg-emerald-500" />
-        Open to roles in India and the Gulf · Immediate joiner
+        Open to roles worldwide · Willing to relocate · Immediate joiner
       </span>
     </div>
   ),

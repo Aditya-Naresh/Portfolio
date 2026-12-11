@@ -55,6 +55,14 @@ import dicom from './dicom.svg'
 import pacs from './pacs.svg'
 import lis from './lis.svg'
 import device from './device.svg'
+import electron from './electron.svg'
+import cache from './cache.svg'
+import upgrade from './upgrade.svg'
+import roleLaptop from './role-laptop.svg'
+import roleWarehouse from './role-warehouse.svg'
+import roleHotel from './role-hotel.svg'
+import roleContainer from './role-container.svg'
+import roleCatering from './role-catering.svg'
 export {
     css,
     express,
@@ -113,4 +121,12 @@ export {
     pacs,
     lis,
     device,
+    electron,
+    cache,
+    upgrade,
+    roleLaptop,
+    roleWarehouse,
+    roleHotel,
+    roleContainer,
+    roleCatering,
 }

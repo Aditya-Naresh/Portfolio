@@ -5,12 +5,11 @@ import {
 import "react-vertical-timeline-component/style.min.css";
 import CTA from "../components/CTA";
 import {
-  earlierExperience,
   education,
   experiences,
   highlights,
   openSourceContribution,
-  skillGroups,
+  skills,
 } from "../constants";
 
 const About = () => {
@@ -19,7 +18,7 @@ const About = () => {
       <div className="fade-up">
         <span className="open-pill">
           <span className="h-2 w-2 rounded-full bg-emerald-500" />
-          Open to roles in India and the Gulf · Immediate joiner · Willing to relocate
+          Open to roles worldwide · Willing to relocate · Immediate joiner
         </span>
         <h1 className="head-text mt-5">
           Software Developer building{" "}
@@ -44,22 +43,17 @@ const About = () => {
         ))}
       </div>
 
-      <div className="py-12">
+      <div className="py-10">
         <h2 className="subhead-text">Technical Skills</h2>
-        <div className="mt-8 grid gap-5 md:grid-cols-2">
-          {skillGroups.map((group) => (
-            <div key={group.title} className="card-surface p-5">
-              <h3 className="font-poppins text-sm font-semibold uppercase tracking-wide text-slate-500">
-                {group.title}
-              </h3>
-              <div className="mt-4 flex flex-wrap gap-2.5">
-                {group.items.map((item) => (
-                  <span key={item.name} className="chip">
-                    <img src={item.icon} alt="" className="h-5 w-5 object-contain" loading="lazy" />
-                    {item.name}
-                  </span>
-                ))}
-              </div>
+        <div className="mt-8 flex flex-wrap gap-3">
+          {skills.map((skill) => (
+            <div
+              key={skill.name}
+              className="flex items-center gap-2 rounded-xl border border-slate-200 bg-white px-3 py-2 shadow-sm"
+              title={skill.type}
+            >
+              <img src={skill.imageUrl} alt="" className="h-5 w-5 object-contain" />
+              <span className="text-sm font-medium text-slate-700">{skill.name}</span>
             </div>
           ))}
         </div>
@@ -88,6 +82,7 @@ const About = () => {
                   {experience.title}
                 </h3>
                 <p className="!m-0 font-medium text-slate-600">{experience.company_name}</p>
+                {experience.points.length > 0 && (
                 <ul className="my-5 ml-5 list-disc space-y-2">
                   {experience.points.map((point) => (
                     <li key={point} className="pl-1 text-sm leading-relaxed text-slate-600">
@@ -95,29 +90,11 @@ const About = () => {
                     </li>
                   ))}
                 </ul>
+                )}
               </VerticalTimelineElement>
             ))}
           </VerticalTimeline>
         </div>
-      </div>
-
-      <div className="py-10">
-        <h2 className="subhead-text">Earlier Experience</h2>
-        <p className="mt-3 text-sm text-slate-500">
-          Before software I worked in operations, logistics and hospitality, including a stint in Qatar. It taught me accuracy, customer handling and working under pressure.
-        </p>
-        <ol className="mt-6 space-y-4 border-l-2 border-blue-100 pl-6">
-          {earlierExperience.map((item) => (
-            <li key={item.title} className="relative">
-              <span className="absolute -left-[31px] top-1.5 h-3 w-3 rounded-full border-2 border-blue-500 bg-white" />
-              <p className="text-xs font-medium uppercase tracking-wide text-slate-400">{item.date}</p>
-              <h3 className="font-poppins text-base font-semibold text-slate-900">{item.title}</h3>
-              {item.detail && (
-                <p className="mt-1 text-sm leading-relaxed text-slate-600">{item.detail}</p>
-              )}
-            </li>
-          ))}
-        </ol>
       </div>
 
       <div className="py-6">
