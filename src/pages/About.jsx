@@ -10,7 +10,7 @@ import {
   experiences,
   highlights,
   openSourceContribution,
-  skillGroups,
+  skills,
 } from "../constants";
 
 const About = () => {
@@ -44,22 +44,17 @@ const About = () => {
         ))}
       </div>
 
-      <div className="py-12">
+      <div className="py-10">
         <h2 className="subhead-text">Technical Skills</h2>
-        <div className="mt-8 grid gap-5 md:grid-cols-2">
-          {skillGroups.map((group) => (
-            <div key={group.title} className="card-surface p-5">
-              <h3 className="font-poppins text-sm font-semibold uppercase tracking-wide text-slate-500">
-                {group.title}
-              </h3>
-              <div className="mt-4 flex flex-wrap gap-2.5">
-                {group.items.map((item) => (
-                  <span key={item.name} className="chip">
-                    <img src={item.icon} alt="" className="h-5 w-5 object-contain" loading="lazy" />
-                    {item.name}
-                  </span>
-                ))}
-              </div>
+        <div className="mt-8 flex flex-wrap gap-3">
+          {skills.map((skill) => (
+            <div
+              key={skill.name}
+              className="flex items-center gap-2 rounded-xl border border-slate-200 bg-white px-3 py-2 shadow-sm"
+              title={skill.type}
+            >
+              <img src={skill.imageUrl} alt="" className="h-5 w-5 object-contain" />
+              <span className="text-sm font-medium text-slate-700">{skill.name}</span>
             </div>
           ))}
         </div>
