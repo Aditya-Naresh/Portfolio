@@ -13,28 +13,38 @@ const InfoBox = ({ text, link, btnText }) => (
 
 const renderContent = {
   1: (
-    <h1 className="sm:text-xl sm:leading-snug text-center neo-brutalism-blue py-4 px-8 text-white mx-5">
-      Hi, I am <span className="font-semibold">Aditya</span> 👋
-      <br />A Fullstack Developer and a Tech Enthusiast.
-    </h1>
+    <div className="mx-5 flex flex-col items-center gap-3">
+      <h1 className="sm:text-xl sm:leading-snug text-center neo-brutalism-blue py-4 px-8 text-white">
+        Hi, I am <span className="font-semibold">Aditya</span> 👋
+        <br />A Software Developer building Python, Django and React products.
+        <br />
+        <span className="text-sm sm:text-base opacity-90">
+          Healthtech backends, real-time apps, web and Android.
+        </span>
+      </h1>
+      <span className="open-pill">
+        <span className="h-2 w-2 rounded-full bg-emerald-500" />
+        Open to roles in India and the Gulf · Immediate joiner
+      </span>
+    </div>
   ),
   2: (
     <InfoBox
-      text="Worked on some projects I built from scratch and built some skills from it"
+      text="Production healthtech experience, plus products I built end to end"
       link={"/about"}
       btnText={"Learn More"}
     />
   ),
   3: (
     <InfoBox
-      text="I've got a few projects under my belt—want to see what I've been building?"
+      text="Real-time chat and video, an e-commerce platform, and an Android app. Want to see them?"
       link={"/projects"}
       btnText={"See My Work"}
     />
   ),
   4: (
     <InfoBox
-      text="Need a project done or looking for a dev? I'm just a few keystrokes away"
+      text="Hiring a Python or full-stack developer? I'm just a message away"
       link={"/contact"}
       btnText={"Let's Talk"}
     />
