@@ -39,6 +39,9 @@ import {
   pacs,
   lis,
   device,
+  electron,
+  cache,
+  upgrade,
 } from "../assets/icons";
 
 export const skills = [
@@ -57,6 +60,19 @@ export const skills = [
   { imageUrl: aws, name: "AWS", type: "Cloud" },
   { imageUrl: azure, name: "Azure", type: "Cloud" },
   { imageUrl: webrtc, name: "WebRTC", type: "Communication" },
+  { imageUrl: fastapi, name: "FastAPI", type: "Backend" },
+  { imageUrl: drf, name: "Django REST Framework", type: "Backend" },
+  { imageUrl: django, name: "Django Channels", type: "Backend" },
+  { imageUrl: electron, name: "Electron", type: "Desktop" },
+  { imageUrl: websocket, name: "WebSockets", type: "Communication" },
+  { imageUrl: postgresql, name: "PostgreSQL", type: "Database" },
+  { imageUrl: mysql, name: "MySQL", type: "Database" },
+  { imageUrl: nginx, name: "Nginx", type: "Server" },
+  { imageUrl: gunicorn, name: "Gunicorn", type: "Server" },
+  { imageUrl: githubactions, name: "CI/CD", type: "Tools" },
+  { imageUrl: upgrade, name: "Python 2-to-3 modernization", type: "Backend" },
+  { imageUrl: device, name: "Hardware interfacing", type: "Integration" },
+  { imageUrl: cache, name: "API caching", type: "Backend" },
 ];
 
 export const experiences = [
@@ -155,75 +171,6 @@ export const highlights = [
   { value: ">97%", label: "Faster Integration Dashboard API after pagination and index tuning" },
   { value: "101", label: "Automated tests across Tutor Connect (68) and GreatKart (33)" },
   { value: "Web + Android", label: "Shipped end to end, with CI and an auto-built APK" },
-];
-
-export const skillGroups = [
-  {
-    title: "Languages",
-    items: [
-      { name: "Python", icon: python },
-      { name: "JavaScript", icon: javascript },
-      { name: "TypeScript", icon: typescript },
-    ],
-  },
-  {
-    title: "Backend",
-    items: [
-      { name: "Django", icon: django },
-      { name: "Django REST Framework", icon: drf },
-      { name: "django-ninja", icon: ninja },
-      { name: "FastAPI", icon: fastapi },
-      { name: "Django Channels", icon: django },
-      { name: "Celery", icon: celery },
-      { name: "WebSockets", icon: websocket },
-      { name: "WebRTC", icon: webrtc },
-      { name: "Webhooks", icon: webhook },
-    ],
-  },
-  {
-    title: "Frontend & Mobile",
-    items: [
-      { name: "React", icon: react },
-      { name: "Redux Toolkit", icon: redux },
-      { name: "Tailwind CSS", icon: tailwindcss },
-      { name: "React Native", icon: react },
-      { name: "Expo (Android)", icon: expo },
-    ],
-  },
-  {
-    title: "Data",
-    items: [
-      { name: "PostgreSQL", icon: postgresql },
-      { name: "MongoDB / AWS DocumentDB", icon: mongodb },
-      { name: "MySQL", icon: mysql },
-      { name: "Redis", icon: redis },
-      { name: "Elasticsearch", icon: elasticsearch },
-    ],
-  },
-  {
-    title: "Healthcare integrations",
-    items: [
-      { name: "HL7", icon: hl7 },
-      { name: "DICOM", icon: dicom },
-      { name: "PACS (Weasis, Horos)", icon: pacs },
-      { name: "LIS", icon: lis },
-      { name: "Device interfacing", icon: device },
-    ],
-  },
-  {
-    title: "Cloud & DevOps",
-    items: [
-      { name: "Docker", icon: docker },
-      { name: "GitHub Actions CI/CD", icon: githubactions },
-      { name: "Git", icon: git },
-      { name: "AWS", icon: aws },
-      { name: "Azure", icon: azure },
-      { name: "Render", icon: render },
-      { name: "Vercel", icon: vercel },
-      { name: "Nginx", icon: nginx },
-      { name: "Gunicorn", icon: gunicorn },
-    ],
-  },
 ];
 
 export const earlierExperience = [
